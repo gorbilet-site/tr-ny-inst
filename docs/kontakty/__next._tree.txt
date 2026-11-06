@@ -1,0 +1,4 @@
+:HL["/blackfriday-newyear-inst/_next/static/css/c77936dbe10252de.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"kontakty","h":64,"c":"$Q2"}]]
+0:{"b":"Yibgd4sVAnIEpiC4zv6LH","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
