@@ -1,35 +1,27 @@
 # Новый год в новом городе — Instagram
 
+Зимний гид Горбилета на декабрь 2026 — январь 2027.
+
 Сайт: https://gorbilet-site.github.io/blackfriday-newyear-inst/
 
-Репозиторий: https://github.com/gorbilet-site/blackfriday-newyear-inst
+Пять направлений — Москва, Петербург, Калининград, Казань и Нижний Новгород — раскрываются внутри общего табло. В каждом городе восемь идей, включая четыре предложения с билетами. Отдельный раздел содержит шесть готовых туров из Петербурга.
 
-Копия актуального новогоднего лендинга с восемью зимними фотографиями. Версия для Instagram.
+## Обновление от 16 декабря 2026
 
-## UTM
+Оформление белое, голубое и синее. Сезонные тексты и превью ссылок обновлены. Все 26 предложений проверены по страницам Горбилета: статус active, открытые будущие даты, текущие цены и скидки. Карточки показывают цену и опубликованные даты. «Дворец впечатлений» и экскурсия по Нижегородскому кремлю пока имеют даты только до 31 декабря; это указано в карточках.
 
-- utm_source=inst
-- utm_medium=stories_TR (регистр сохранён)
-- utm_campaign=moscow_newyear_<город>: moscow, spb, kaliningrad, kazan, nn
-- utm_content — последний сегмент адреса предложения
-- общие кнопки Горбилета: campaign=other_newyear_tr, content=home
-- Петербургский гид: content=black-friday-gorbilet; московский: content=ogni-moskvy
-- туры из Петербурга: campaign=moscow_newyear_spb
+Источник проверки: project-notes/offer-audit-2026-12-16.json. Цены могут меняться; проверка не гарантирует наличие каждого тарифа на каждой дате.
 
-Контакты сообщества ВКонтакте сохранены: https://vk.ru/gorbilet_travel.
+## Редактирование и сборка
 
-Полная таблица размеченных ссылок: link-audit.csv. Проверка: npm run check:links.
+- src/data/cities.ts — идеи городов, цены, скидки и даты.
+- src/data/tours.ts — туры, стоимость за человека при двухместном размещении.
+- src/data/offer-photos.json и public/offers — локальные фотографии и их источники.
+- src/app/globals.css — цвета и типографика.
+- src/lib/site.ts — тексты проекта, контакты и разметка.
 
-## Сборка
+Установка: npm install. Разработка: npm run dev. После изменения текста: npm run typograph. Проверки: npm run check:links и npm run lint. Публикация: npm run build:pages, затем коммит и push исходников и docs. GitHub Pages использует main:/docs. Для автономного HTML: npm run build:single.
 
-Установить зависимости: npm install. Локальная разработка: npm run dev.
+## Разметка
 
-GitHub Pages: npm run build:pages. Результат в docs, путь публикации main:/docs. В конфигурации сборки заданы адрес https://gorbilet-site.github.io/blackfriday-newyear-inst и basePath /blackfriday-newyear-inst.
-
-Один HTML-файл со встроенными фотографиями: npm run build:single. Результат novyj-god-v-novom-gorode.html.
-
-Для Windows предусмотрена сборка npm run build:webpack.
-
-Тексты используют неразрывные пробелы после предлогов и союзов. Скрипт npm run typograph сохраняет типографику при последующих изменениях.
-
-Сведения о фотографиях: src/data/offer-photos.json. Зимние варианты имеют суффикс -winter, исходники сохранены рядом. Промпты: project-notes/winter-photo-prompts.json.
+Существующая схема сохранена: source=inst, medium=stories_TR, campaign=moscow_newyear_<город>, content — последний сегмент ссылки. Общие переходы: campaign=other_newyear_tr, content=home. Контакт сообщества: https://vk.ru/gorbilet_travel.
