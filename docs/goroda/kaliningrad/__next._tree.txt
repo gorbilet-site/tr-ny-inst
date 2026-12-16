@@ -1,5 +1,5 @@
-:HL["/tr-ny-inst/_next/static/css/c25282ccd9e08cfc.css","style"]
+:HL["/tr-ny-inst/_next/static/css/6c5ee18b01fcc954.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"kaliningrad","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"goroda","h":64,"c":"$Q2"}]]
-0:{"b":"jpJMFxl2-YTPSyOe_4aPs","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"q7MqLs2caBMCXVi8GPXgd","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
